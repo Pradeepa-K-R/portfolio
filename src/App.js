@@ -84,7 +84,7 @@ function App() {
                 <div className="w-72 h-72 md:w-[22rem] md:h-[22rem] rounded-full p-2 bg-gradient-to-tr from-cyan-500 to-purple-600 shadow-[0_0_50px_rgba(168,85,247,0.3)]">
                   <div className="w-full h-full rounded-full border-4 border-slate-950 overflow-hidden bg-slate-900">
                     <img
-                      src="photo1.JPEG"
+                      src="/photo1.JPEG"
                       alt="Pradeepa K R"
                       className="w-full h-full object-cover hover:scale-110 transition duration-700"
                     />
