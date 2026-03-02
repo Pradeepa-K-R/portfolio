@@ -72,9 +72,13 @@ function App() {
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-5 pt-6 justify-center md:justify-start">
-                  <a href="/Resume.pdf" download className="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white px-8 py-3.5 rounded-xl font-semibold transition duration-300 shadow-[0_0_20px_rgba(6,182,212,0.4)] text-center transform hover:-translate-y-1">
-                    Download Resume
-                  </a>
+                  <a 
+  href="/resume.pdf" 
+  download="Pradeepa_Resume.pdf" 
+  className="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold py-3 md:py-4 px-6 md:px-8 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_30px_rgba(6,182,212,0.5)] transform hover:-translate-y-1 transition-all duration-300 text-base md:text-lg inline-flex items-center justify-center"
+>
+  Download Resume 📄
+</a>
                   <a href="#projects" className="bg-white/5 backdrop-blur-md border border-white/10 hover:bg-white/10 text-gray-100 px-8 py-3.5 rounded-xl font-semibold transition duration-300 text-center transform hover:-translate-y-1">
                     View Projects
                   </a>
